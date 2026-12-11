@@ -1,0 +1,8 @@
+{
+  "name": "BusyDesk Accounting",
+  "description": "Windows-style GST accounting, inventory management, double-entry voucher processing, and financial reporting software.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
